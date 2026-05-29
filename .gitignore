@@ -1,0 +1,16 @@
+# Raw and generated EMG data
+Data/raw/
+Data/processed/
+
+# Python cache and local runtime files
+__pycache__/
+*.py[cod]
+
+# Local settings exported from the GUI
+*.json
+
+# Common OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
